@@ -14,11 +14,11 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [🌷 - Ontwerpen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki/Ontwerpen)
 <br>
-[🫧 - Bouwen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki/Bouwen)
+[🫧 - Bouwen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen)
 <br>
-[🌷 - Integreren](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki/Integreren)
+[🌷 - Integreren](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Integreren)
 <br>
-[🫧 - Testen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki/Testen)
+[🫧 - Testen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Testen)
 <br>
 
 ***
