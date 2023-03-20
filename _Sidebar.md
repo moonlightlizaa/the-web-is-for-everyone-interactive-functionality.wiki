@@ -10,7 +10,7 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [🌷 - Visual Thinking](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki)
 <br>
-[🫧 - Analyse](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki/Analyse)
+[🫧 - Analyse](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Analyse)
 <br>
 [🌷 - Ontwerpen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki/Ontwerpen)
 <br>
