@@ -12,7 +12,7 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [🫧 - Analyse](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Analyse)
 <br>
-[🌷 - Ontwerpen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki/Ontwerpen)
+[🌷 - Ontwerpen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen)
 <br>
 [🫧 - Bouwen](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen)
 <br>
