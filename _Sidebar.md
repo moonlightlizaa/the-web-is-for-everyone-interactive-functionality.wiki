@@ -8,7 +8,7 @@ Er is ook een planning te zien in de projects tab!
 Ik heb mijn wiki ingedeeld volgens de developers lifecycle: 
 <br>
 <br>
-[🌷 - Visual Thinking](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functuonality/wiki)
+[🌷 - Visual Thinking](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki)
 <br>
 [🫧 - Analyse](https://github.com/moonlightlizaa/the-web-is-for-everyone-interactive-functionality/wiki/Analyse)
 <br>
