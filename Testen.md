@@ -1,10 +1,10 @@
 # Testen
 
-
-Wij hebben tijdens de code/design review de website getest op verschillende oude apparaten. Ik heb hier gedocumenteerd wat ik heb uitgevonden.
+Hier documenteer ik op welke manieren ik mijn website heb getest. 
 
 ## Windows surface
 
+Wij hebben tijdens de code/design review de website getest op verschillende oude apparaten. Ik heb hier gedocumenteerd wat ik heb uitgevonden.
 Ik heb mijn website getest op een windows surface:
 
 Het ziet er heel goed uit! Yay!
