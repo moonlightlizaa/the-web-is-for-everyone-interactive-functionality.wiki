@@ -1,5 +1,8 @@
 # Testen
 
+
+Wij hebben tijdens de code/design review de website getest op verschillende oude apparaten. Ik heb hier gedocumenteerd wat ik heb uitgevonden.
+
 ## Windows surface
 
 Ik heb mijn website getest op een windows surface:
