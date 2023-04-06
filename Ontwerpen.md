@@ -1,6 +1,5 @@
 # Ontwerpen
 
-## Schetsen
 
 ## Figma: Mobile
 
