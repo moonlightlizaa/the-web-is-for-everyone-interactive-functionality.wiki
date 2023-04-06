@@ -1,1 +1,17 @@
 # Bouwen
+
+## Media Queries: Mobile first
+
+Na de workshop in sprint 6 over Mobile First beginnen ben ik erachter gekomen dat ik het makkelijker vind om mobile first te beginnen dus heb ik het vanaf dat moment ook zo gelaten. 
+
+Ik gebruik hiervoor (bijna) altijd dezelfde media queries en zet ze ook alvast klaar in mijn CSS. het gaat hier om de volgende: 
+
+`@media (min-width: 31em) `
+
+`@media (min-width: 45em) `
+
+`@media (min-width: 68em)`
+
+Hierdoor is mijn website te gebruiken op telefoons, tablets en laptops. Ik test dit tijdens het bouwen met [Polypane](https://polypane.app/) (we love web van 18 januari) maar ook om het even op verschillende apparaten die ik thuis heb te openen. 
+
+Voor mijn mobile design zijn de methodes te zien in 1 column, daarna is het voor de iPad/tablet in 2 columns of 3 (ligt eraan welke je hebt en hoe je scherm gebruikt: horizontaal of verticaal). Voor laptop/ desktop is het 3 columns, maar ik denk erover na om het voor nog grotere schermen te veranderen naar 4, maar voor nu heb ik dat nog niet gedaan. 
