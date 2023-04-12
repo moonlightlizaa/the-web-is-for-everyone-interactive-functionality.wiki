@@ -4,6 +4,14 @@ Hier hou ik mijn bouwfase bij. Ik heb hier gedocumenteerd hoe mijn nieuwe versie
 
 Ik heb een paar dingen nog kunnen overnemen van mijn oude Visual Thinking project van de vorige sprints, maar een groot deel daarvan heb ik ook nog moeten aanpassen, omdat ik er nu achter ben gekomen dat sommige dingen op een andere manier konden. 
 
+
+## Toevoegen Detail Pagina
+
+Om een pagina toe te voegen voor elke tekenmethode heb ik als eerste een route gemaakt in mijn app.js file. Als ik heel eerlijk ben heb ik hiervoor hulp gekregen van mijn teamgenoot, omdat ik er zelf niet uitkwam. Ik heb deze stap uiteindelijk herhaald voor het toevoegen van andre pagina's
+
+![1111](https://user-images.githubusercontent.com/106411511/231472033-6be4bd99-3a9d-4ccf-93a6-e7351ca04e5b.jpg)
+
+
 ## Partials: Head & Custom Properties 
 
 Ik heb als eerste mijn head partial gemaakt. Hierin heb ik (naast de link naar CSS, fonts en JS files) de navigatie van mijn website staan, zodat ik dit niet steeds opnieuw hoef te maken. Ook heb ik meteen voor de belangrijke kleuren en fonts van Visual Thinking custom properties gemaakt. 
