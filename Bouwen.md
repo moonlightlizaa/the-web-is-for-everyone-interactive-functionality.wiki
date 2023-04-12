@@ -1,5 +1,13 @@
 # Bouwen
 
+## Partials: Head & Custom Properties 
+
+Ik heb als eerste mijn head partial gemaakt. Hierin heb ik (naast de link naar CSS, fonts en JS files) de navigatie van mijn website staan, zodat ik dit niet steeds opnieuw hoef te maken. Ook heb ik meteen voor de belangrijke kleuren en fonts van Visual Thinking custom properties gemaakt. 
+
+Dit is vooral handig om te gebruiken, omdat het makkelijk is om dingen aan te passen die ik vaak heb gebruikt. 
+
+![wiki-bouwen-3](https://user-images.githubusercontent.com/106411511/229349643-2ab2dcbd-e914-4fb0-808e-838fde7cad3c.jpg)
+
 ## Media Queries: Mobile first
 
 Na de workshop in sprint 6 over Mobile First beginnen ben ik erachter gekomen dat ik het makkelijker vind om mobile first te beginnen dus heb ik het vanaf dat moment ook zo gelaten. 
