@@ -3,7 +3,7 @@
 
 ## Figma: Mobile
 
-Ik heb Figma versies gemaakt van mijn schetsen. Ik ga nu een detail pagina maken voor de tekenmethodes van Visual Thinking. Ik heb hiervoor wel een prototype design gekregen, maar het design is nog niet beschikbaar voor de telefoon. Dus heb ik even bedacht hoe het eruit moet zien voor de telefoon. Ik heb geen Figma versie van de laptop en tablet versie gemaakt, omdat die wel aangeleverd waren. 
+Ik heb Figma versies gemaakt voor de detail pagina. Ik ga nu een detail pagina maken voor de tekenmethodes van Visual Thinking. Ik heb hiervoor wel een prototype design gekregen, maar het design is nog niet beschikbaar voor de telefoon. Dus heb ik even bedacht hoe het eruit moet zien voor de telefoon. Ik heb geen Figma versie van de laptop en tablet versie gemaakt, omdat die wel aangeleverd waren. 
 
 ![figma](https://user-images.githubusercontent.com/106411511/230033723-eaae4928-fa7a-4f42-9c93-094e30ee3ec5.jpg)
 
